@@ -11,4 +11,4 @@ The default parameters work particularly well with the "beta57" scheduler includ
 Use this to enable RES4LYF's custom Flux model code. This is required to use the regional conditioning nodes included in this repo.
 Note that if you decide to stop using regional conditioning, you should run the workflow (and cancel it) with enable=false. This will restore the original Flux model code.
 
-![image](https://github.com/user-attachments/assets/865cc730-7861-4b87-8975-ace9e0f5ccf1)
+![image](https://github.com/user-attachments/assets/8ca38ce3-0116-4774-9618-c28abf396544)

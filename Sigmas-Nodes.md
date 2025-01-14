@@ -10,12 +10,12 @@ sigma = the noise level at each step.
 
 **σ<sub>up</sub>** = how much noise is added after each step.
 
-**σ + σ<sub>down</sub>** = the maximum noise level at each step.
+**σ + σ<sub>up</sub>** = the maximum noise level at each step.
 
-**Δt̂** = the full step size: how much noise is removed at each step after noise is added (sigma + sigma_up - sigma_down). Ultimately, the effect on the overall sampling process matches delta_t below. 
+**Δt̂** = the full step size: how much noise is removed at each step after noise is added (σ + σ<sub>up</sub> - σ<sub>down</sub>). Ultimately, the effect on the overall sampling process matches delta_t below. 
 
-**Δt** = the step size: how much noise is removed at each step (sigma - sigma_next).
+**Δt** = the step size: how much noise is removed at each step (σ - σ<sub>next</sub>).
 
-alpha_ratio = how much the current latent is scaled by (as a multiplier) at each step prior to noise addition.
+**α<sub>ratio</sub>** = how much the current latent is scaled by (as a multiplier) at each step prior to noise addition.
 
 ![image](https://github.com/user-attachments/assets/59373e78-0e3b-4373-98c5-4624ff434502)

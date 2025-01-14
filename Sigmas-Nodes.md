@@ -10,7 +10,7 @@ sigma_down = how far down the sampler really goes, when noise addition is being 
 
 sigma_up = how much noise is added after each step.
 
-**σ** + σ<sub>down</sub> = the maximum noise level at each step.
+**σ + σ<sub>down</sub>** = the maximum noise level at each step.
 
 **Δt̂** = the full step size: how much noise is removed at each step after noise is added (sigma + sigma_up - sigma_down). Ultimately, the effect on the overall sampling process matches delta_t below. 
 

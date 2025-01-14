@@ -4,11 +4,11 @@ Use this node to analyze the trends for the sigmas with various noise settings. 
 
 sigma = the noise level at each step.
 
-sigma_next = the target noise level at the end of each step.
+**σ<sub>next</sub>** = the target noise level at the end of each step.
 
-sigma_down = how far down the sampler really goes, when noise addition is being used. 
+**σ<sub>down</sub>** = how far down the sampler really goes, when noise addition is being used. 
 
-sigma_up = how much noise is added after each step.
+**σ<sub>up</sub>** = how much noise is added after each step.
 
 **σ + σ<sub>down</sub>** = the maximum noise level at each step.
 

@@ -2,7 +2,7 @@
 
 Use this node to analyze the trends for the sigmas with various noise settings. The model input is required.
 
-sigma = the noise level at each step.
+**σ** = the noise level at each step.
 
 **σ<sub>next</sub>** = the target noise level at the end of each step.
 

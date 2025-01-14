@@ -12,7 +12,7 @@ sigma_up = how much noise is added after each step.
 
 sigma + sigma_up = the maximum noise level at each step.
 
-delta_t_hat = the full step size: how much noise is removed at each step after noise is added (sigma + sigma_up - sigma_down). Ultimately, the effect on the overall sampling process matches delta_t below. 
+Δdelta_t_hat = the full step size: how much noise is removed at each step after noise is added (sigma + sigma_up - sigma_down). Ultimately, the effect on the overall sampling process matches delta_t below. 
 
 delta_t = the step size: how much noise is removed at each step (sigma - sigma_next).
 
